@@ -5,7 +5,7 @@ EXPECTED_ID="${2:?Missing image ID}"
 [[ "$IMAGE" =~ ^[0-9]{12}\.dkr\.ecr\.ap-southeast-2\.amazonaws\.com/cloudmart-node@sha256:[a-f0-9]{64}$ ]]
 [[ "$EXPECTED_ID" =~ ^sha256:[a-f0-9]{64}$ ]]
 REGISTRY="${IMAGE%%/*}"
-REGION=ap-northeast-2
+REGION=ap-southeast-2
 if systemctl is-active --quiet cloudmart-node.service || systemctl is-enabled --quiet cloudmart-node.service; then
     echo 'Disable the Day 05 systemd service first.' >&2
     exit 1
